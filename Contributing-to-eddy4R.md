@@ -153,13 +153,18 @@ delete branch `fixDesc`
 	- BaseModi
 	- base-name is a noun carrying the unit of the parameter
 	- example: Temp00 for NIST standard temperature (293.5 K)
-	- parameter definition
+	- definition: constant (Cnst)
+		- hard coded, e.g. in a definition-function, wrapper-function, internal data
 		- single number
 		- not changing through the course of a definition-function, wrapper-function or workflow evaluation
-	- parameter-set definition
-		- multiple parameters are being supplied
-		- parameter-set is a list with entries for individual parameters
-		- parameter-set follows parameter coding style
+	- definition parameter (Para)
+		- supplied as an argument, e.g. to a definition-function or a wrapper-function
+		- single number
+		- not changing through the course of a definition-function, wrapper-function or workflow evaluation
+	- definition: constant-set (CnstSet), parameter-set (ParaSet)
+		- multiple constants (parameters) are being supplied
+		- constant-set (parameter-set) is a list with entries for individual constants (parameters)
+		- constant-set (parameter-set) follows "constants, parameters all PascalCase" coding style
 
 - environmental variables all UPPERCASE
 	- BASEMODI
