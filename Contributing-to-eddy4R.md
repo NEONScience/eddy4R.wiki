@@ -161,7 +161,7 @@ delete branch `fixDesc`
 		- derived or supplied as an argument, e.g. to a definition-function or a wrapper-function
 		- single number
 		- not changing through the course of a definition-function, wrapper-function or workflow evaluation
-	- definition: constant-set (CnstSet), parameter-set (ParaSet)
+	- definition: constant-set (SetCnst), parameter-set (SetPara)
 		- multiple constants (parameters) are being supplied
 		- constant-set (parameter-set) is a list with entries for individual constants (parameters)
 		- constant-set (parameter-set) follows "constants, parameters all PascalCase" coding style
