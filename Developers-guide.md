@@ -511,6 +511,23 @@ However, the most robust way to use package data is the use the double-colon ope
 
 <a name="DockerResources"></a>
 
+# Subtree updates
+From the combined repo (i.e. NEON-FIU-algorithm) in the terminal:
+
+- 1st time:
+```
+git remote add eddy4R git@github.com:NEONScience/eddy4R.git
+
+```
+
+- Regular update (All commits in eddy4R repo and squashed in the combined repo [NEON-FIU-algorithm]):
+
+```
+git fetch eddy4R
+git subtree pull --prefix=ext/eddy4R --squash eddy4R main
+git subtree push --prefix=ext/eddy4R eddy4R main
+```
+
 # Additional Docker resources 
 
 - Introductory podcast (60 min): [Software Engineering Radio Episode 217: James Turnbull on Docker](http://www.se-radio.net/2015/01/episode-217-james-turnbull-on-docker/)- 	
